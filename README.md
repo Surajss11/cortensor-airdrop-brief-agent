@@ -39,9 +39,9 @@ URL ──► [1] analyst Agent ── forced tool: research_campaign (READ_ONLY
 ## Setup
 
 ```bash
-git clone <this repo> && cd cortensor-agent
+git clone https://github.com/Surajss11/cortensor-airdrop-brief-agent && cd cortensor-airdrop-brief-agent
 python3.11 -m venv .venv && . .venv/bin/activate
-pip install -r requirements.txt
+pip install -r requirements.txt            # pins openminion==0.1.26 (tested)
 
 export OPENMINION_HOME="$PWD" OPENMINION_DATA_ROOT="$PWD/.openminion"   # keep state in the project
 ```
@@ -85,6 +85,7 @@ python -m pytest -q tests                         # deterministic tests, no mode
 
 - `demo/demo.mp4`: terminal recording of a real run (tests, provider check, one model-backed brief with the reviewer
   subagent and the approval-gated tracker save). Waiting on the model is sped up; nothing else is edited.
+- Demo video link (88 s MP4): https://github.com/Surajss11/cortensor-airdrop-brief-agent/raw/master/demo/demo.mp4
 - `demo/demo.cast`: the same recording as an asciinema cast (`asciinema play demo/demo.cast`).
 - `demo/demo.sh`: the exact script that was recorded, so anyone can reproduce it.
 
